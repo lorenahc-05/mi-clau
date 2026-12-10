@@ -11,6 +11,7 @@ import Suerte from './pages/Suerte'
 import Bien from './pages/Bien'
 import Cita6Nov from './pages/Cita6Nov'
 import Cumple from './pages/Cumple'
+import Code from './pages/Code'
 
 // ── Animated route wrapper ────────────────────────────────────────────────────
 function PageTransition({ children }) {
@@ -40,6 +41,7 @@ function AnimatedRoutes() {
         <Route path="/bien" element={<PageTransition><Bien /></PageTransition>} />
         <Route path="/cita6nov" element={<PageTransition><Cita6Nov /></PageTransition>} />
         <Route path="/cumple" element={<PageTransition><Cumple /></PageTransition>} />
+        <Route path="/code" element={<PageTransition><Code /></PageTransition>} />
       </Routes>
     </AnimatePresence>
   )
